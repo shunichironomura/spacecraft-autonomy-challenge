@@ -31,7 +31,7 @@ jobs:
 
     steps:
       - name: Bump version
-        uses: conjikidow/bump-version-action@v4.2.4
+        uses: conjikidow/bump-version-action@v4.3.0
         with:
           label-major: update::major
           label-minor: update::minor
