@@ -6,17 +6,17 @@ workflows:
     '.github/workflows/actions-lock.yaml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/bump-version.yaml':
-        - 'conjikidow/bump-version-action@v4.2.4'
+        - 'conjikidow/bump-version-action@v4.3.0'
     '.github/workflows/ci.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'astral-sh/setup-uv@v10.3.3'
+        - 'astral-sh/setup-uv@v10.4.0'
         - 'commitizen-tools/setup-cz@v0.9.1'
-        - 'crate-ci/typos@v1.52.0'
-        - 'j178/prek-action@v3.1.0'
-        - 'reviewdog/action-suggester@v1.27.0'
-        - 'rvben/rumdl@v0.3.2'
+        - 'crate-ci/typos@v1.52.2'
+        - 'j178/prek-action@v3.1.1'
+        - 'reviewdog/action-suggester@v1.27.1'
+        - 'rvben/rumdl@v0.3.5'
         - 'tj-actions/changed-files@v47.0.6'
-        - 'tombi-toml/setup-tombi@v1.11.0'
+        - 'tombi-toml/setup-tombi@v1.11.3'
         - 'zizmorcore/zizmor-action@v0.8.1'
     '.github/workflows/manage-pull-requests.yaml':
         - 'commitizen-tools/setup-cz@v0.9.1'
@@ -44,14 +44,14 @@ dependencies:
         commit: 'sha1-ece7cb06caefa5fff74198d8649806c4678c61a1'
         owner_id: 44036562
         repo_id: 192625525
-    'astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884':
-        ref: 'v10.3.0'
-        commit: 'sha1-1c37ad07a6a961277cf70c0d37d6f313000f5884'
-        owner_id: 115962839
-        repo_id: 846733598
-    'astral-sh/setup-uv@v10.3.3':
+    'astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2':
         ref: 'v10.3.3'
         commit: 'sha1-68559e99cc807c1eb7e9238fd43a15bba460eec2'
+        owner_id: 115962839
+        repo_id: 846733598
+    'astral-sh/setup-uv@v10.4.0':
+        ref: 'v10.4.0'
+        commit: 'sha1-1db35dd8eee11c5894872e0b383ae6c406cf738d'
         owner_id: 115962839
         repo_id: 846733598
     'commitizen-tools/setup-cz@v0.9.1':
@@ -62,17 +62,17 @@ dependencies:
         uses:
             - 'actions/github-script@v8'
             - 'actions/setup-python@v6'
-    'conjikidow/bump-version-action@v4.2.4':
-        ref: 'v4.2.4'
-        commit: 'sha1-81d28c7b875a29c4e58cbcffe6f25503fdc8ba81'
+    'conjikidow/bump-version-action@v4.3.0':
+        ref: 'v4.3.0'
+        commit: 'sha1-c58e4529b50fe2ad1da6fb449ecfc2fb4e564f49'
         owner_id: 103401287
         repo_id: 1202575155
         uses:
             - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
-            - 'astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884'
-    'crate-ci/typos@v1.52.0':
-        ref: 'v1.52.0'
-        commit: 'sha1-4c8b7f51ca60df14e3c5ca82770dfbbe6c3dae85'
+            - 'astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2'
+    'crate-ci/typos@v1.52.2':
+        ref: 'v1.52.2'
+        commit: 'sha1-276087d9a4f06398b3e04825487805e2d7375888'
         owner_id: 36412122
         repo_id: 181782286
     'crazy-max/ghaction-github-labeler@v6.0.0':
@@ -85,26 +85,26 @@ dependencies:
         commit: 'sha1-9b3254085494b55a0f7c4c2b3d2d52cc712ce370'
         owner_id: 9919
         repo_id: 259445878
-    'j178/prek-action@v3.1.0':
-        ref: 'v3.1.0'
-        commit: 'sha1-44924fe9ef4a6f88253c4b6b1bf11c689d3ce53d'
+    'j178/prek-action@v3.1.1':
+        ref: 'v3.1.1'
+        commit: 'sha1-7b101f8338a08d2bd6fdb3625e4e7692428763a3'
         owner_id: 10510431
         repo_id: 1052387486
-    'reviewdog/action-setup@v1.5.0':
+    'reviewdog/action-setup@d8a7baabd7f3e8544ee4dbde3ee41d0011c3a93f':
         ref: 'v1.5.0'
         commit: 'sha1-d8a7baabd7f3e8544ee4dbde3ee41d0011c3a93f'
         owner_id: 48765237
         repo_id: 286005511
-    'reviewdog/action-suggester@v1.27.0':
-        ref: 'v1.27.0'
-        commit: 'sha1-295fd4e5482381f33925c46ca5c2f66c69370267'
+    'reviewdog/action-suggester@v1.27.1':
+        ref: 'v1.27.1'
+        commit: 'sha1-fd22a83b1ebc13fd8aee5d57b06793fce6f20fb9'
         owner_id: 48765237
         repo_id: 284627247
         uses:
-            - 'reviewdog/action-setup@v1.5.0'
-    'rvben/rumdl@v0.3.2':
-        ref: 'v0.3.2'
-        commit: 'sha1-1e0f1d13c87418c31e0d59dacddd98f27a02efcc'
+            - 'reviewdog/action-setup@d8a7baabd7f3e8544ee4dbde3ee41d0011c3a93f'
+    'rvben/rumdl@v0.3.5':
+        ref: 'v0.3.5'
+        commit: 'sha1-ba563d6780c6119bd526c869a730b492c1ad54e5'
         owner_id: 5196381
         repo_id: 940812004
     'tj-actions/changed-files@v47.0.6':
@@ -112,9 +112,9 @@ dependencies:
         commit: 'sha1-9426d40962ed5378910ee2e21d5f8c6fcbf2dd96'
         owner_id: 67116787
         repo_id: 344672439
-    'tombi-toml/setup-tombi@v1.11.0':
-        ref: 'v1.11.0'
-        commit: 'sha1-550bea2bd3ce0f557418e363cb497f3bd374176c'
+    'tombi-toml/setup-tombi@v1.11.3':
+        ref: 'v1.11.3'
+        commit: 'sha1-7417bd6e820cf0d4f89d77b48d13ba5d060435bf'
         owner_id: 192336641
         repo_id: 980084562
     'zizmorcore/zizmor-action@v0.8.1':
