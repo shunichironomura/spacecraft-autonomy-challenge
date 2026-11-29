@@ -124,7 +124,7 @@ jobs:
           persist-credentials: false
 
       - name: Audit with zizmor
-        uses: zizmorcore/zizmor-action@v0.8.1
+        uses: zizmorcore/zizmor-action@v0.9.1
         with:
           version: 'v1.31.1'
           advanced-security: false
@@ -135,7 +135,7 @@ jobs:
           always()
           && github.event_name == 'push'
           && github.event.repository.private == false
-        uses: zizmorcore/zizmor-action@v0.8.1
+        uses: zizmorcore/zizmor-action@v0.9.1
         with:
           version: 'v1.31.1'
           advanced-security: true
