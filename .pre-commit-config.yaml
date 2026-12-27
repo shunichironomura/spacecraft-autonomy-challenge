@@ -20,12 +20,12 @@ repos:
       - id: requirements-txt-fixer
 
   - repo: https://github.com/crate-ci/typos
-    rev: 276087d9a4f06398b3e04825487805e2d7375888  # frozen: v1.52.2
+    rev: 530a344fe896d73d3051f14d9985d10463c95fba  # frozen: v1.53.0
     hooks:
       - id: typos
 
   - repo: https://github.com/tombi-toml/tombi-pre-commit
-    rev: 1066584123cce44a99b4818c2b2c4a7e732ff8e9  # frozen: v1.11.3
+    rev: 5cc0c4cc287dae6446dfa03319daaa93bce5568f  # frozen: v1.12.1
     hooks:
       - id: tombi-format
 
@@ -36,7 +36,7 @@ repos:
         args: [--fix]
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: 9026c9127e153371d7a78dfcb0c45ae2046a3d10  # frozen: v0.17.6
+    rev: 580f4ecf88124e8226fb96231fe92f115d14b339  # frozen: v0.17.8
     hooks:
       - id: ruff-check
         args: [--fix]
@@ -71,7 +71,7 @@ repos:
       - id: no-commit-to-branch
 
   - repo: https://github.com/tombi-toml/tombi-pre-commit
-    rev: 1066584123cce44a99b4818c2b2c4a7e732ff8e9  # frozen: v1.11.3
+    rev: 5cc0c4cc287dae6446dfa03319daaa93bce5568f  # frozen: v1.12.1
     hooks:
       - id: tombi-lint
         args: [--error-on-warnings]
@@ -83,7 +83,7 @@ repos:
         args: [--format=standard, --strict]
 
   - repo: https://github.com/commitizen-tools/commitizen
-    rev: e153e14bdac00edc46e390e4f99cbc6bbf808ef6  # frozen: v4.19.4
+    rev: 8e12cbd6699989c4697de4b10e1fea59b783e97e  # frozen: v4.20.5
     hooks:
       - id: commitizen
       - id: commitizen-branch

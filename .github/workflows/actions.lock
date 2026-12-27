@@ -6,17 +6,17 @@ workflows:
     '.github/workflows/actions-lock.yaml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/bump-version.yaml':
-        - 'conjikidow/bump-version-action@v4.3.0'
+        - 'conjikidow/bump-version-action@v4.3.1'
     '.github/workflows/ci.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'astral-sh/setup-uv@v10.4.0'
+        - 'astral-sh/setup-uv@v10.4.2'
         - 'commitizen-tools/setup-cz@v0.9.1'
-        - 'crate-ci/typos@v1.52.2'
-        - 'j178/prek-action@v3.1.1'
+        - 'crate-ci/typos@v1.53.0'
+        - 'j178/prek-action@v3.1.2'
         - 'reviewdog/action-suggester@v1.27.1'
         - 'rvben/rumdl@v0.3.5'
         - 'tj-actions/changed-files@v47.0.6'
-        - 'tombi-toml/setup-tombi@v1.11.3'
+        - 'tombi-toml/setup-tombi@v1.12.1'
         - 'zizmorcore/zizmor-action@v0.8.1'
     '.github/workflows/manage-pull-requests.yaml':
         - 'commitizen-tools/setup-cz@v0.9.1'
@@ -44,14 +44,14 @@ dependencies:
         commit: 'sha1-ece7cb06caefa5fff74198d8649806c4678c61a1'
         owner_id: 44036562
         repo_id: 192625525
-    'astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2':
-        ref: 'v10.3.3'
-        commit: 'sha1-68559e99cc807c1eb7e9238fd43a15bba460eec2'
-        owner_id: 115962839
-        repo_id: 846733598
-    'astral-sh/setup-uv@v10.4.0':
+    'astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d':
         ref: 'v10.4.0'
         commit: 'sha1-1db35dd8eee11c5894872e0b383ae6c406cf738d'
+        owner_id: 115962839
+        repo_id: 846733598
+    'astral-sh/setup-uv@v10.4.2':
+        ref: 'v10.4.2'
+        commit: 'sha1-36300bab3f61b84e19f32b6bd26b7897f3c7e951'
         owner_id: 115962839
         repo_id: 846733598
     'commitizen-tools/setup-cz@v0.9.1':
@@ -62,17 +62,17 @@ dependencies:
         uses:
             - 'actions/github-script@v8'
             - 'actions/setup-python@v6'
-    'conjikidow/bump-version-action@v4.3.0':
-        ref: 'v4.3.0'
-        commit: 'sha1-c58e4529b50fe2ad1da6fb449ecfc2fb4e564f49'
+    'conjikidow/bump-version-action@v4.3.1':
+        ref: 'v4.3.1'
+        commit: 'sha1-6d1c904854b8537c080371c2e28094931fd46a1b'
         owner_id: 103401287
         repo_id: 1202575155
         uses:
             - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
-            - 'astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2'
-    'crate-ci/typos@v1.52.2':
-        ref: 'v1.52.2'
-        commit: 'sha1-276087d9a4f06398b3e04825487805e2d7375888'
+            - 'astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d'
+    'crate-ci/typos@v1.53.0':
+        ref: 'v1.53.0'
+        commit: 'sha1-530a344fe896d73d3051f14d9985d10463c95fba'
         owner_id: 36412122
         repo_id: 181782286
     'crazy-max/ghaction-github-labeler@v6.0.0':
@@ -85,9 +85,9 @@ dependencies:
         commit: 'sha1-9b3254085494b55a0f7c4c2b3d2d52cc712ce370'
         owner_id: 9919
         repo_id: 259445878
-    'j178/prek-action@v3.1.1':
-        ref: 'v3.1.1'
-        commit: 'sha1-7b101f8338a08d2bd6fdb3625e4e7692428763a3'
+    'j178/prek-action@v3.1.2':
+        ref: 'v3.1.2'
+        commit: 'sha1-ffc18817213fd6a7359ef0c4a8f3bcbc1590bee2'
         owner_id: 10510431
         repo_id: 1052387486
     'reviewdog/action-setup@d8a7baabd7f3e8544ee4dbde3ee41d0011c3a93f':
@@ -112,9 +112,9 @@ dependencies:
         commit: 'sha1-9426d40962ed5378910ee2e21d5f8c6fcbf2dd96'
         owner_id: 67116787
         repo_id: 344672439
-    'tombi-toml/setup-tombi@v1.11.3':
-        ref: 'v1.11.3'
-        commit: 'sha1-7417bd6e820cf0d4f89d77b48d13ba5d060435bf'
+    'tombi-toml/setup-tombi@v1.12.1':
+        ref: 'v1.12.1'
+        commit: 'sha1-9079b009e85fa0167f75ee1cdcae0bd5f581e506'
         owner_id: 192336641
         repo_id: 980084562
     'zizmorcore/zizmor-action@v0.8.1':
