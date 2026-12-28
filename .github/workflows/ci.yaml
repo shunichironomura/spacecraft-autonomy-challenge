@@ -89,7 +89,7 @@ jobs:
           persist-credentials: false
 
       - name: Install uv
-        uses: astral-sh/setup-uv@v10.4.0
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           version: '0.13.9'
           enable-cache: false
@@ -159,7 +159,7 @@ jobs:
           persist-credentials: false
 
       - name: Install Tombi
-        uses: tombi-toml/setup-tombi@v1.11.3
+        uses: tombi-toml/setup-tombi@v1.12.1
         with:
           version: '1.8.9'
 
@@ -199,7 +199,7 @@ jobs:
           persist-credentials: false
 
       - name: Install Tombi
-        uses: tombi-toml/setup-tombi@v1.11.3
+        uses: tombi-toml/setup-tombi@v1.12.1
         with:
           version: '1.8.9'
 
@@ -224,7 +224,7 @@ jobs:
           persist-credentials: false
 
       - name: Install uv
-        uses: astral-sh/setup-uv@v10.4.0
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           version: '0.13.9'
           enable-cache: false
@@ -279,7 +279,7 @@ jobs:
           persist-credentials: false
 
       - name: Install uv
-        uses: astral-sh/setup-uv@v10.4.0
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           version: '0.13.9'
           enable-cache: false
@@ -323,7 +323,7 @@ jobs:
           persist-credentials: false
 
       - name: Install uv
-        uses: astral-sh/setup-uv@v10.4.0
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           version: '0.13.9'
           enable-cache: false
@@ -352,7 +352,7 @@ jobs:
           persist-credentials: false
 
       - name: Install uv
-        uses: astral-sh/setup-uv@v10.4.0
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           version: '0.13.9'
           enable-cache: false
@@ -381,7 +381,7 @@ jobs:
           persist-credentials: false
 
       - name: Check spelling
-        uses: crate-ci/typos@v1.52.2
+        uses: crate-ci/typos@v1.53.0
 
   lint-commit-messages:
     name: Lint commit messages
@@ -437,7 +437,7 @@ jobs:
           persist-credentials: false
 
       - name: Run prek hooks
-        uses: j178/prek-action@v3.1.1
+        uses: j178/prek-action@v3.1.2
         with:
           prek-version: 'v0.5.11'
           extra-args: --skip=no-commit-to-branch --all-files
