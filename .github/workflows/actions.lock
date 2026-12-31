@@ -14,10 +14,10 @@ workflows:
         - 'crate-ci/typos@v1.53.0'
         - 'j178/prek-action@v3.1.2'
         - 'reviewdog/action-suggester@v1.27.1'
-        - 'rvben/rumdl@v0.3.5'
+        - 'rvben/rumdl@v0.4.4'
         - 'tj-actions/changed-files@v47.0.6'
         - 'tombi-toml/setup-tombi@v1.12.1'
-        - 'zizmorcore/zizmor-action@v0.8.1'
+        - 'zizmorcore/zizmor-action@v0.9.2'
     '.github/workflows/manage-pull-requests.yaml':
         - 'commitizen-tools/setup-cz@v0.9.1'
     '.github/workflows/sync-labels.yaml':
@@ -80,9 +80,9 @@ dependencies:
         commit: 'sha1-548a7c3603594ec17c819e1239f281a3b801ab4d'
         owner_id: 1951866
         repo_id: 216050313
-    'github/codeql-action@9b3254085494b55a0f7c4c2b3d2d52cc712ce370':
-        ref: 'v4.39.1'
-        commit: 'sha1-9b3254085494b55a0f7c4c2b3d2d52cc712ce370'
+    'github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066':
+        ref: 'v4.39.3'
+        commit: 'sha1-33d7b85da1a04171e211befe2c739303b9a4c066'
         owner_id: 9919
         repo_id: 259445878
     'j178/prek-action@v3.1.2':
@@ -102,9 +102,9 @@ dependencies:
         repo_id: 284627247
         uses:
             - 'reviewdog/action-setup@d8a7baabd7f3e8544ee4dbde3ee41d0011c3a93f'
-    'rvben/rumdl@v0.3.5':
-        ref: 'v0.3.5'
-        commit: 'sha1-ba563d6780c6119bd526c869a730b492c1ad54e5'
+    'rvben/rumdl@v0.4.4':
+        ref: 'v0.4.4'
+        commit: 'sha1-fd5cb6dbca46cf91637c55567dbda6bfcdc20b06'
         owner_id: 5196381
         repo_id: 940812004
     'tj-actions/changed-files@v47.0.6':
@@ -117,10 +117,10 @@ dependencies:
         commit: 'sha1-9079b009e85fa0167f75ee1cdcae0bd5f581e506'
         owner_id: 192336641
         repo_id: 980084562
-    'zizmorcore/zizmor-action@v0.8.1':
-        ref: 'v0.8.1'
-        commit: 'sha1-45d7276c9ca790aabd705e31ca99c6185c3e76dd'
+    'zizmorcore/zizmor-action@v0.9.2':
+        ref: 'v0.9.2'
+        commit: 'sha1-1b4550e929643b8b26a62303c6bd64814271a4f1'
         owner_id: 210636713
         repo_id: 985558803
         uses:
-            - 'github/codeql-action@9b3254085494b55a0f7c4c2b3d2d52cc712ce370'
+            - 'github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066'
